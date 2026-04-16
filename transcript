@@ -1,15 +1,2 @@
-# Compile of testbench.v was successful.
-vsim work.testbench
-# vsim work.testbench 
-# Start time: 13:39:59 on Apr 13,2026
-# Loading work.testbench
-# Loading work.fa_circuit
-add wave -position end  sim:/testbench/a
-add wave -position end  sim:/testbench/b
-add wave -position end  sim:/testbench/cin
-add wave -position end  sim:/testbench/sum
-add wave -position end  sim:/testbench/cout
-run
-write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/wave.do}
-# End time: 13:42:26 on Apr 13,2026, Elapsed time: 0:02:27
-# Errors: 0, Warnings: 2
+# Compile of fa_circuit.v was successful.
+# Compile of fa_circuit.v was successful.

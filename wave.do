@@ -1,10 +1,8 @@
 onerror {resume}
 quietly WaveActivateNextPane {} 0
-add wave -noupdate /testbench/a
-add wave -noupdate /testbench/b
-add wave -noupdate /testbench/cin
-add wave -noupdate /testbench/sum
-add wave -noupdate /testbench/cout
+add wave -noupdate /testbench/A
+add wave -noupdate /testbench/B
+add wave -noupdate /testbench/Y
 TreeUpdate [SetDefaultTree]
 WaveRestoreCursors {{Cursor 1} {0 ps} 0}
 quietly wave cursor active 0
@@ -22,4 +20,4 @@ configure wave -griddelta 40
 configure wave -timeline 0
 configure wave -timelineunits ps
 update
-WaveRestoreZoom {0 ps} {148 ps}
+WaveRestoreZoom {0 ps} {265 ps}

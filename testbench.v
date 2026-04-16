@@ -1,33 +1,33 @@
-// testbench for xor module
+// testBench for xor module
 module testbench;
-	//tb signals
-	reg a;
-	reg b;
+	//tB signAls
+	reg A;
+	reg B;
 	reg cin;
 	wire sum;
 	wire cout;
 	
 	
-	// instantiate xor module
+	// instAntiAte xor module
 	fa_circuit dut(
 	.sum(sum),
 	.cout(cout),
-	.A(a),
-	.B(b),
+	.A(A),
+	.B(B),
 	.cin(cin)
 	);
 	
 	
-	// apply stimuli
+	// Apply stimuli
 	initial begin
-		a=0; b=0; cin=0; #10;
-		a=0; b=0; cin=1; #10;
-		a=0; b=1; cin=0; #10;
-		a=0; b=1; cin=1; #10;
-		a=1; b=0; cin=0; #10;
-		a=1; b=0; cin=1; #10;
-		a=1; b=1; cin=0; #10;
-		a=1; b=1; cin=1; #10;
+		A=0; B=0; cin=0; #10;
+		A=0; B=0; cin=1; #10;
+		A=0; B=1; cin=0; #10;
+		A=0; B=1; cin=1; #10;
+		A=1; B=0; cin=0; #10;
+		A=1; B=0; cin=1; #10;
+		A=1; B=1; cin=0; #10;
+		A=1; B=1; cin=1; #10;
 	
 	end
 

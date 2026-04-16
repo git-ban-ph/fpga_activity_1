@@ -10,46 +10,46 @@ z2
 cModel Technology
 dC:/Users/abeln/Documents/FPGA_demo/demo1_xor
 vfa_circuit
-!s110 1776058417
+!s110 1776309132
 !i10b 1
-!s100 Q;10oSO3`f6EPG25j;B=f1
+!s100 R6b:XEHX;RV?_Qz=g@kVX2
 Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
-IRn37bgI>7Qf5e@:IZhJaM2
+IeA^GL?zlBWM^Y6Q8NWUNW3
 Z1 VDg1SIo80bB@j0V0VzS_@n1
 Z2 dC:/Users/abeln/Documents/FPGA Projects/fpga_activity_1
-w1776058281
+w1776309088
 8C:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/fa_circuit.v
 FC:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/fa_circuit.v
-!i122 0
-L0 13 25
+!i122 8
+L0 13 18
 Z3 OV;L;2020.1;71
 r1
 !s85 0
 31
-!s108 1776058416.000000
+!s108 1776309132.000000
 !s107 C:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/fa_circuit.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/fa_circuit.v|
 !i113 1
 Z4 o-work work
 Z5 tCvgOpt 0
 vtestbench
-!s110 1776058796
+!s110 1776308140
 !i10b 1
-!s100 mB<Kb6NV:EL<=2O;E7dM^0
+!s100 AVFgonUz3acQRlze09F980
 R0
-IGZzK6?mO62k@coGSC=^Jz2
+IOZ;<oLe[FfXfI_feJD?cC3
 R1
 R2
-w1776058706
+w1776308094
 8C:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/testbench.v
 FC:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/testbench.v
-!i122 3
+!i122 6
 L0 2 33
 R3
 r1
 !s85 0
 31
-!s108 1776058796.000000
+!s108 1776308140.000000
 !s107 C:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/testbench.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/fpga_activity_1/testbench.v|
 !i113 1
